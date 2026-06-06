@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+  <classes>
+  <class name="Tests.LoginTest"></class>
+  <!--<class name="Tests.DeleteUserTest"></class>
+  <class name="Tests.CancelDeleteTest"></class>
+ <class name="Tests.EditUserTest"></class>
+  <class name="Tests.SearchUserTest"></class>
+  <class name="Tests.AddUserTest"></class>
+  <class name="Tests.AddJobTest"></class>
+  <class name="Tests.EditJobTest"></class>
+  <class name="Tests.AddWorkShiftTest"></class>
+  <class name="Tests.SearchLeaveListTest"></class>
+  <class name="Tests.AssignLeaveTest"></class>-->
+  <class name="Tests.LogoutTest"></class>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
